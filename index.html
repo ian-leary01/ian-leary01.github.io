@@ -25,57 +25,320 @@ class="logo">{{ site.title }}</div>
       <ul>
         <li><a href="{{ '/' | relative_url }}">Home</a></li>
                                               <li><a
-                              href="#about">About</a></li>
+                              href="#assessment">Self-Assessment</a></li>
                                               <li><a
-                              href="#projects">Projects</a></li>
+                              href="#code-review">Code Review</a></li>
                                               <li><a
-                              href="#contact">Contact</a></li>
-      
+                              href="#artifacts">Artifacts</a></li>
+                                              <li><a
+                              href="#narratives">Narratives</a></li>
+                                              <li><a
+                              href="#contact">Contact</a></li>  
       </ul>
     </nav>
   </header>
   <main>
-    <section class="hero">
-      <h1>Hi, I'm Ian.</h1>
+    <section id="home" class="hero">
+
+      <p class ="section-label">Computer Science ePortfolio</p>
+
+      <h1> Hello, my name is Ian Leary.</h1>
 
       <p>
-        Welcome to my ePortfolio, where I will be discussing my professional growth 
-        in the computer science field through three enhancements that I have developed
-        to improve projects made in previous courses. 
+        Welcome to my Computer Science ePortfolio. This portfolio represents my 
+        growth as a software developerand demonstratesmy abilities in software design
+        and engineering, algorithms and data structures, and database development.
       </p>
 
-      <a class="button"
-    href="#projects">View My Projects</a>
+      <div class="hero-buttons">
+        <a class="button" href="#assessment">
+          Professional Self-Assessment
+        </a>
+
+        <a class="button button-secondary" href="artifacts">
+          View My Artifacts
+        </a>
+      </div>
     </section>
-    <section id="about">
-      <h2> About Me</h2>
-      <p>
-        My name is Ian Leary, I am interested in software development, web development, and creating applications that solve real problems.
+    <section id="assessment">
+      <p class="section-label"> Professional Reflection</p>
+
+      <h2>Professional Self-Assessment</h2>
+
+      <p class="section-intro">
+        This professional self-assessment reflects on my development throughout
+        the Computer Science program, the skills I have developed, and how these
+        experiences have prepared me for professional work in computer science.
       </p>
-    </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
+      <div class="content-block">
+        <h3>Professional Growth</h3>
 
-      <div
-      class="project-card">
-        <h3>Artifact Number 1</h3>
         <p>
-         Software engineering and design enhancement, Weight Tracking Application
+          [Professional self-assessment introduction will go here.]
         </p>
+      </div>
+
+      <div class="content-block">
+        <h3>Course Outcomes</h3>
+        <p> [Discuss how I have reached accomplished course outcomes here]</p>
       </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
+    <section id="code-review">
+      <p class="section-label">Code Analysis</p>
 
-      <p> 
-      All of my Projects will be posted on GitHub
+      <h2>Informal Code Review</h2>
+
+      <p class="section-intro">
+        I have conducted a code review of each artifact to evaluate its functionality, 
+        and discuss the original application as well as its improvements.
       </p>
+
+      <div class="video-container">
+        <h3>Code Review Video</h3>
+        <p>
+          [The Code review video or video link will be here]
+        </p>
+      </div>
+
+      <div class="review-grid">
+        <article class="content-card">
+          <h3>Existing Functionality</h3>
+          <p>
+            [Brief Summary of the features and functionality before enhancements]
+          </p>
+        </article>
+
+        <article class="content-card">
+          <h3>Code Analysis></h3>
+          <p>
+            [Summary of oppurtunities identified in areas such as functionality, security
+            testing, documentation, and maintainability]
+          </p>
+        </article>
+
+        <article class="content-card">
+          <h3>Planned Enhancements</h3>
+          <p>
+            [Summary of Enhancements proposed during the code review and skills they were
+            intended to demonstrate]
+          </p>
+        </article>
+      </div>
     </section>
+
+    <section id="artifacts">
+      <p class="section-label">Technical Work</p>
+      <h2>Portfolio Artifacts</h2>
+      <p class="section-intro">
+        My selected artifacts were enhanced across three areas of computer science.
+        Together, these enhancements demonstrate growth in software engineering,
+        algorithms and data structures, and database development.
+      </p>
+
+      <article class="artifact-card">
+        <p class="artifact-number">Enhancement One</p>
+        <h3>Software Design and Engineering</h3>
+        <h4>Artifact Overview</h4>
+        <p>
+          [Brief description of the original artifact.]
+        </p>
+        <h4>Enhancement</h4>
+        <p>
+          [Brief Description of the software and engineering enhancement]
+        </p>
+        <h4>Skills Demonstrated</h4>
+
+        <ul classes="skill-list">
+          <li>[Skill Demonstrated]</li>
+          <li>[Skill Demonstrated]</li>
+          <li>[Skill Demonstrated]</li>
+        </ul>
+
+        <div class="artifact-links">
+          <a class="button" href="#">
+            Original Artifact
+          </a>
+
+          <a class="button" href="#">
+            Enhanced Artifact
+          </a>
+
+          <a class ="button button-secondary" href="narrative-one">
+            Read Narrative
+          </a>
+        </div>
+      </article>
+
+      <article class="artifact-card">
+        <p class="artifact-number">Enhancement Two</p>
+        <h3>Algorithms and Data Structures</h3>
+        <h4>Artifact Overview</h4>
+        <p>
+          [Brief description of the original artifact.]
+        </p>
+        <h4>Enhancement</h4>
+        <p>
+          [Brief Description of the algorithms and data structures enhancement]
+        </p>
+        <h4>Skills Demonstrated</h4>
+
+        <ul classes="skill-list">
+          <li>[Skill Demonstrated]</li>
+          <li>[Skill Demonstrated]</li>
+          <li>[Skill Demonstrated]</li>
+        </ul>
+
+        <div class="artifact-links">
+          <a class="button" href="#">
+            Original Artifact
+          </a>
+
+          <a class="button" href="#">
+            Enhanced Artifact
+          </a>
+
+          <a class ="button button-secondary" href="narrative-one">
+            Read Narrative
+          </a>
+        </div>
+      </article>
+
+      <article class="artifact-card">
+        <p class="artifact-number">Enhancement Three</p>
+        <h3>Databases</h3>
+        <h4>Artifact Overview</h4>
+        <p>
+          [Brief description of the original artifact.]
+        </p>
+        <h4>Enhancement</h4>
+        <p>
+          [Brief Description of the database enhancement]
+        </p>
+        <h4>Skills Demonstrated</h4>
+
+        <ul classes="skill-list">
+          <li>[Skill Demonstrated]</li>
+          <li>[Skill Demonstrated]</li>
+          <li>[Skill Demonstrated]</li>
+        </ul>
+
+        <div class="artifact-links">
+          <a class="button" href="#">
+            Original Artifact
+          </a>
+
+          <a class="button" href="#">
+            Enhanced Artifact
+          </a>
+
+          <a class ="button button-secondary" href="narrative-one">
+            Read Narrative
+          </a>
+        </div>
+      </article>   
+    </section>
+
+    <section id="narratives">
+      <p class="section-label">Enhancement Reflection</p>
+      <h2>Artifact Narratives</h2>
+      <p class="section-intro">
+        The following narratives describe my reasons for selecting each enhancement, the skills demonstrated through the work,
+        challenges encountered during development, and my reflection on the final results.
+      </p>
+      <article id="narrative-one" class="narrative">
+        <p class="articfact-number">Narrative One</p>
+        <h3>Software Engineering and Design</h3>
+        <h4>Artifact Description</h4>
+        <p>
+          [Narrative content will go here]
+        </p>
+        <h4>Justification for Inclusion</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+        <h4> Enhancement and Skills Demonstrated</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+        <h4>Reflection</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+      </article>
+
+      <article id="narrative-two" class="narrative">
+        <p class="articfact-number">Narrative Two</p>
+        <h3>Algorithms and Data Structures</h3>
+        <h4>Artifact Description</h4>
+        <p>
+          [Narrative content will go here]
+        </p>
+        <h4>Justification for Inclusion</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+        <h4> Enhancement and Skills Demonstrated</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+        <h4>Reflection</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+      </article>
+
+      <article id="narrative-three" class="narrative">
+        <p class="articfact-number">Narrative Three</p>
+        <h3>Databases</h3>
+        <h4>Artifact Description</h4>
+        <p>
+          [Narrative content will go here]
+        </p>
+        <h4>Justification for Inclusion</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+        <h4> Enhancement and Skills Demonstrated</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+        <h4>Reflection</h4>
+        <p>
+          [Narrative Content will go here]
+        </p>
+      </article>
+
+      <section id="project-links">
+        <p class="section-label">Resources</p>
+        <h2>Project Links</h2>
+        <div class="link-grid">
+          <a class="content-card project-link" href="#">
+            <h3>GitHub Profile</h3>
+            <p>View my GitHub repositories and development work.</p>
+          </a>
+          < a class="content-card project-link" href="#">
+            <h3>Artifact Repository</h3>
+            <p> View the source code associated with my enhanced artifacts.</p>
+          </a>
+        </div>
+      </section>
+
+      <section id="contact">
+        <p class ="section-label">Contact</p>
+        <h2> Let's Connect</h2>
+        <p>
+          Thank you for taking the time to review my Computer Science ePortfolio
+        </p>
+
+        <p>
+          [Professional contact information or GitHub profile link will go here.]
+        </p>
+      </section>      
   </main>
   <footer>
-    <p> 2026 Ian Leary</p>
+    <p>2026 Ian Leary | Computer Science ePortfolio</p>
   </footer>
 </body>
 </html>

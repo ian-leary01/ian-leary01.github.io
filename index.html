@@ -410,19 +410,66 @@ class="logo">{{ site.title }}</div>
         <h3>Algorithms and Data Structures</h3>
         <h4>Artifact Description</h4>
         <p>
-          [Narrative content will go here]
+          The artifact that I have selected for the Algorithms and Data Structures category is my CS-300 ABCU Advising Course Planner,
+          which was developed in C++. The original application loads course information from a CSV file into a collection of Course
+          structures. Each course contains a course number, course name, and a vector containing its prerequisites. The application 
+          allows the user to load the course data, display the complete course list in alphanumeric order, and search for an individual
+          course to view its information and direct prerequisites. I selected this artifact because its existing use of course and 
+          prerequisite data provided an opportunity to demonstrate more advanced data structures and algorithms while expanding the 
+          usefulness of the original application.
         </p>
         <h4>Justification for Inclusion</h4>
         <p>
-          [Narrative Content will go here]
+          I selected this artifact for my ePortfolio because it demonstrates my understanding of C++ programming, data structures,
+          searching, sorting, file processing, and algorithm development. The original program successfully stored course records 
+          in a vector and allowed the user to locate courses and display their immediate prerequisites. However, the original
+          implementation did not analyze prerequisite relationships beyond the prerequisites stored directly within the selected course. 
         </p>
         <h4> Enhancement and Skills Demonstrated</h4>
         <p>
-          [Narrative Content will go here]
+          For my enhancement, I introduced a graph-based representation of course dependencies using an adjacency-list structure. I used
+          an unordered_map to associate each course number with its collection of prerequisite courses. I then implemented a recursive
+          Depth-First Search (DFS) algorithm that traverses the graph and follows prerequisite relationships through multiple levels. 
+          An unordered_set tracks courses that have already been visited during traversal. I also added a new menu option that allows the
+          user to request the prerequisite dependency path for a selected course. This significantly expands the original application's 
+          capabilities because the program can now analyze interconnected course relationships instead of displaying only a course's 
+          immediate prerequisites. The existing dataset demonstrates why this enhancement is useful. For example, CSCI400 has prerequisites 
+          of CSCI301 and CSCI350, while those courses lead to additional prerequisites such as CSCI101 and CSCI300. Those courses lead to still 
+          more prerequisite relationships within the dataset. The enhanced graph traversal can therefore follow these relationships throughout
+          the prerequisite structure.  
+        </p>
+        <p>
+          This enhancement continues to align strongly with Course Outcomes 3 and 4, which I identified in my original enhancement plan. The
+          enhancement demonstrates my ability to design and evaluate a computing solution using appropriate algorithmic principles and data
+          structures. Rather than relying exclusively on the original vector-based representation, I evaluated the nature of the prerequisite 
+          problem and implemented a graph because course dependencies can naturally be represented through connected vertices and edges. The
+          use of an adjacency list, hash-based containers, recursive DFS, and traversal-state tracking demonstrates my ability to select computing 
+          techniques that are appropriate for the problem being addressed.  
+        </p>
+        <p>
+          The completed enhancement also demonstrates my ability to use established computing practices to deliver additional value through an
+          existing software solution. The original functionality remains available, while the graph and DFS algorithm extend the application
+          with dependency-analysis capabilities. I do not currently need to change the outcome coverage plan established in Module One because
+          the completed implementation demonstrates the algorithm selection, data-structure selection, problem-solving, and computing practices
+          that I originally intended this enhancement to address.  
         </p>
         <h4>Reflection</h4>
         <p>
-          [Narrative Content will go here]
+          Enhancing this artifact helped strengthen my understanding of how the choice of a data structure affects what a program can accomplish.
+          The original vector was appropriate for storing Course objects, but I learned that the prerequisite problem could be represented more 
+          effectively as a graph when the goal changed from displaying direct prerequisites to following dependencies through multiple courses.
+          Implementing the adjacency list helped me better understand how an unordered_map can represent relationships between data rather than 
+          simply storing individual records. Implementing DFS also gave me practical experience with recursion and maintaining a set of visited
+          nodes during a graph traversal.  
+        </p>
+        <p>
+          One of the challenges was enhancing the existing program without disrupting its original functionality. Instead of replacing the existing
+          vector Course, I retained the original course collection and added the dependency graph alongside it. This allowed the existing course list 
+          and course information features to continue working while the graph supported the new prerequisite traversal functionality. I also implemented
+          the enhancement incrementally by first building the graph from the existing CSV data, confirming that the original application still worked, and 
+          then adding the DFS traversal and new menu functionality. This process reinforced the importance of testing software after individual changes
+          rather than making several major modifications at once. Overall, the enhancement improved my understanding of graphs, adjacency lists, hash-base
+          d collections, recursions, depth first search, and how algorithms and data structures can be applied to extend an existing application.
         </p>
       </article>
 
@@ -431,19 +478,73 @@ class="logo">{{ site.title }}</div>
         <h3>Databases</h3>
         <h4>Artifact Description</h4>
         <p>
-          [Narrative content will go here]
+          The artifact I selected for the Databases category is my CS-360 Weight Tracking Application. This Android application was originally developed 
+          using Java and SQLite and allows users to create accounts, log in, enter daily weight information, set goal weights, edit or delete existing entries,
+          and manage SMS related functionality. The original database consisted primarily of a users table and a weights table. The users table stored account
+          information, while the weights table stored individual weight records and associated those records with users through their usernames. I selected this
+          artifact because the application already depended on persistent data storage and provided an opportunity to demonstrate my ability to improve an existing 
+          database through relational database design and normalization. 
         </p>
         <h4>Justification for Inclusion</h4>
         <p>
-          [Narrative Content will go here]
+          I selected the Weight Tracking Application for my ePortfolio because it demonstrates the important role that database design plays within a complete
+          software application. In the original implementation, the weights table stored the username as text with each weight record, while goal-weight information
+          was also stored directly within individual weight entries. Although this design allowed the application to function, it relied heavily on repeated textual 
+          information and did not fully utilize the numeric primary key already assigned to each user.  
         </p>
         <h4> Enhancement and Skills Demonstrated</h4>
         <p>
-          [Narrative Content will go here]
+          For my enhancement, I redesigned portions of the SQLite database to create stronger relationships between the application's data. I introduced a separate
+          goals table containing a numeric primary key, a user_id foreign key, and the user's current target weight. I then modified the weights table so that weight
+          entries are associated with users through user_id rather than storing the username directly. This allows both weight and goal information to reference the 
+          primary key of the related record in the users table. I also implemented database methods that translate the username used by the application's interface 
+          into the appropriate numeric user ID when performing database operations. 
+        </p>
+        <p>
+          The enhanced design also separates the concept of a user's current goal from historical goal information. The dedicated goals table maintains the user's
+          current target weight, while historical weight records can retain the goal associated with the entry at the time it was created. The application uses the 
+          current goal from the relational goals table when calculating and displaying progress analytics. Overall, these changes create a clearer relational database 
+          structure, reduce reliance on repeated textual identifiers, improve data organization, and provide a more scalable foundation for future development. 
+        </p>
+        <p>
+          This enhancement aligns strongly with Course Outcomes 3 and 4, which I identified in my original enhancement plan. The completed database redesign required
+          me to evaluate the limitations of the original schema and make design decisions regarding how users, weight entries, and goals should be related. The use of
+          primary keys, foreign keys, separate relational tables, and user specific queries demonstrates my ability to design a computing solution using established
+          computer science and database practices. 
+        </p>
+        <p>
+          The enhancement also demonstrates my ability to apply well founded computing techniques to improve an existing software solution. Rather than simply adding 
+          another feature to the application, I modified the underlying data model to improve how information is stored and related. The enhanced application continues
+          to support the original user-facing functionality while using a more structured relational design behind the scenes. Based on the completed implementation, 
+          I do not believe I need to significantly change my original course outcome coverage plan because the enhancement demonstrates the database design, problem 
+          solving, implementation and professional computing practices that I intended to address.  
         </p>
         <h4>Reflection</h4>
         <p>
-          [Narrative Content will go here]
+          Enhancing this artifact gave me a better understanding of how database structure can affect the design and maintainability of an entire application. One of
+          the most important lessons I learned was the advantage of relating records through stable primary and foreign keys instead of relying on repeated values such
+          as usernames. The original application already assigned a numeric ID to each user, but the weight records were associated with users through the username field. 
+          Refactoring this relationship helped me better understand how relational modeling and normalization can be applied to an existing application rather than only
+          during the initial database design.  
+        </p>
+        <p>
+          One of the main challenges was making database changes without breaking functionality that had already been completed during my Software Engineering and Design 
+          enhancement. I addressed this problem incrementally. I first introduced the new goals table and verified that account creation and login continued to function.
+          I then implemented methods for retrieving a user's numeric ID and storing and retrieving a user's current goal. After verifying those changes, I integrated the 
+          goal information into the application's progress analytics and then updated the weights relationship to use the user's numeric ID. Testing after each individual 
+          change helped me identify problems without having to troubleshoot the entire application at once.  
+        </p>
+        <p>
+          Another challenge occurred while integrating the relational goal information into DataActivity. Some of my initial changes caused method and variable conflicts, 
+          which resulted in several unresolved symbol errors. I corrected the issue by reorganizing the data-loading and progress-summary methods so that the weight history
+          and current goal were retrieved separately and then passed to the appropriate analytics logic. This experience reinforced the importance of testing incremental 
+          database changes, maintaining clear separation between database and application responsibilities, and carefully tracing how data moves between the database, 
+          repository, business logic, and user interface. 
+        </p>
+        <p>
+          Overall, this enhancement strengthened my understanding of SQLite, relational database design, primary and foreign keys, normalization, database versioning, 
+          user-specific queries, CRUD operations, and application/database integration. It also demonstrated how a database can be redesigned while preserving the 
+          functionality of an existing application. 
         </p>
       </article>
 

@@ -346,19 +346,62 @@ class="logo">{{ site.title }}</div>
         <h3>Software Engineering and Design</h3>
         <h4>Artifact Description</h4>
         <p>
-          [Narrative content will go here]
+          The artifact I selected for the Software Engineering and Design category is my CS-360 Weight Tracking Application.
+          The application was originally developed as a mobile Android Application that allows users to create an account, 
+          log in, record daily weight information, establish goal weights, edit or delete previous entries, and manage SMS
+          functionality. The original application used Java, Android Studio, and an SQLite database to provide persistent 
+          storage for user and weight information. I selected this artifact because it represents a functional application 
+          that I was able to revisit and improve using software engineering concepts developed throughout the Computer Science
+          program.  
         </p>
         <h4>Justification for Inclusion</h4>
         <p>
-          [Narrative Content will go here]
+          I selected the Weight Tracking Application for my ePortfolio because the artifact demonstrates several areas of 
+          software development, including object-oriented programming, user interface development, database integration, 
+          and application design. The original version was functional, but the activities communicated directly with the
+          DatabaseHelper, which created a strong dependency between user interface and data access portions of the application. 
+          To improve the design, I implemented a WeightRepository that provides a separate layer between the activities and the 
+          database. The AddWeightActivity, DataActivity, and EditWeightActivity now use the repository for weight-related data
+          operations rather than directly accessing the database.  
         </p>
         <h4> Enhancement and Skills Demonstrated</h4>
         <p>
-          [Narrative Content will go here]
+          I also enhanced the application by introducing progress analytics. I created separate ProgressCalculator and 
+          ProgressSummary classes so that the application's business logic would not need to be placed directly within 
+          DataActivity. The enhanced application can now calculate and display the users starting weight, current weight, 
+          overall-weight change, goal weight, percentage of progress towards the goal, and average recorded weight. These 
+          enhancements improved the original artifact by applying separation of concerns, modularity, encapsulation, and more 
+          maintainable application architecture while also providing functionality that delivers meaningful information to the
+          user.
+        </p>
+        <p>
+          The completed enhancement supports the course outcomes I originally identified, particularly Course Outcomes 3 and 4. 
+          The enhancement required me to evaluate the original application architecture, identify limitations, and design a more
+          modular solution using established software engineering principles. Implementing the repository layer demonstrated my
+          ability to evaluate design choices and improve the organization and maintainability of an existing computing solution.
+          The progress analytics functionality also required me to develop a separate component for processing stored weight 
+          information and presenting useful results to the user. After completing the enhancement, I do not believe I need to
+          significantly change my original outcome-coverage plan because the finished implementation demonstrates the software 
+          design, problem solving, and professional computing practices that I intended to address.
         </p>
         <h4>Reflection</h4>
         <p>
-          [Narrative Content will go here]
+          Enhancing this artifact helped me better understand the difference between developing software that simply works 
+          and designing software that is organized for continued development and maintenance. One of the most important things
+          I learned was the value of separation of concerns. The original application allowed activities to interact directly 
+          with the database, but introducing the repository layer created a clearer boundary between the user interface and 
+          data access responsibilities. Creating ProgressCalculator separately from DataActivity reinforced this concept because
+          the calculations could be handled as business logic rather than becoming another responsibility of the user-interface
+          class. 
+        </p>
+        <p>
+          One challenge was implementing architectural changes without breaking the functionality that had already worked.
+          I addressed this by making the enhancement incrementally, first creating the repository and then updating the add,
+          display, edit, and delete operations individually. I tested the application after the change before introducing the
+          analytics functionality. Another important consideration was understanding how the existing database returned weight
+          records so that the analytics correctly identified the starting and current weights. Overall, the enhancement
+          strengthened my understanding of refactoring, modular software architecture, object-oriented design, and the importance 
+          of testing existing functionality while adding new capabilities.
         </p>
       </article>
 
